@@ -1,0 +1,17 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+# dependencies / build output
+/node_modules
+/.next/
+/out/
+*.tsbuildinfo
+next-env.d.ts
+
+# local / editor / tooling
+.DS_Store
+.env*
+.claude/
+.agents/
+scratch.mjs
+scratch.py
