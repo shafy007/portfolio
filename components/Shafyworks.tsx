@@ -9,11 +9,11 @@ const products = [
     kind: "Wear OS app",
     pkg: "com.shafyworks.pokedex",
     text: "A sci-fi scanner for your smartwatch. Scan a random Pokémon, search by name, save favorites, and read base stats, abilities and evolution chains, with rotating-bezel scrolling and data cached after first load. Built with Flutter Flame.",
-    status: "Google Play listing in progress",
+    status: "Closed testing on Google Play",
     logo: "/projects/wristdex_logo.png",
     links: [
+      { label: "Get it on Google Play", url: "https://play.google.com/apps/testing/com.shafyworks.pokedex" },
       { label: "Website", url: "https://wristdex-app.web.app" },
-      { label: "Privacy policy", url: "https://wristdex-app.web.app/privacy" },
     ],
   },
   {
@@ -21,14 +21,11 @@ const products = [
     kind: "Wear OS app + developer tools",
     pkg: "com.shafyworks.handsoff.wear",
     text: "Approve your coding agent's permission prompts from your wrist. When Claude Code, Codex, Cursor or Antigravity asks to run something, your watch buzzes and you tap Approve or Deny. Requests are end-to-end encrypted, and no answer never means yes. Editor extensions for VS Code and JetBrains IDEs.",
-    status: "Open testing on Google Play",
+    status: "Closed testing on Google Play",
     logo: "/projects/handsoff_logo.png",
     links: [
       { label: "Get it on Google Play", url: "https://play.google.com/apps/testing/com.shafyworks.handsoff.wear" },
       { label: "Website", url: "https://hands-off-6e643.web.app" },
-      { label: "Setup guide", url: "https://hands-off-6e643.web.app/start" },
-      { label: "Privacy policy", url: "https://hands-off-6e643.web.app/privacy" },
-      { label: "Delete your data", url: "https://hands-off-6e643.web.app/delete-account" },
     ],
   },
 ];

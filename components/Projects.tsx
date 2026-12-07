@@ -101,8 +101,8 @@ const categories = [
         hook: "A sci-fi scanner for your Wear OS watch, built with Flutter Flame, Flutter's game engine, for the animated radar. Scan a random Pokémon, search by name, save favorites, and read base stats, abilities and full evolution chains, all with rotating-bezel scrolling and data cached after first load.",
         tags: ["Flutter Flame", "Wear OS"],
         links: [
+          { label: "Get it on Google Play", url: "https://play.google.com/apps/testing/com.shafyworks.pokedex" },
           { label: "Website", url: "https://wristdex-app.web.app" },
-          { label: "Privacy policy", url: "https://wristdex-app.web.app/privacy" },
         ],
         image: "/projects/wristdex_logo.png",
         imageFit: "contain" as const,
@@ -113,8 +113,8 @@ const categories = [
         hook: "Approve your coding agent's permission prompts from your wrist. When Claude Code, Codex, Cursor or Antigravity asks to run something, your watch buzzes and you tap Approve or Deny. Requests are end-to-end encrypted, and no answer never means yes.",
         tags: ["Wear OS", "Kotlin", "Node.js", "E2E Encryption"],
         links: [
-          { label: "Google Play", url: "https://play.google.com/apps/testing/com.shafyworks.handsoff.wear" },
-          { label: "Setup guide", url: "https://hands-off-6e643.web.app/start" },
+          { label: "Get it on Google Play", url: "https://play.google.com/apps/testing/com.shafyworks.handsoff.wear" },
+          { label: "Website", url: "https://hands-off-6e643.web.app" },
         ],
         image: "/projects/handsoff_logo.png",
         imageFit: "contain" as const,
