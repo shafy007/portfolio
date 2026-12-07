@@ -12,7 +12,8 @@ const products = [
     status: "Google Play listing in progress",
     logo: "/projects/wristdex_logo.png",
     links: [
-      { label: "Privacy policy", url: "https://hands-off-6e643.web.app/wristdex-privacy" },
+      { label: "Website", url: "https://wristdex-app.web.app" },
+      { label: "Privacy policy", url: "https://wristdex-app.web.app/privacy" },
     ],
   },
   {
@@ -24,6 +25,7 @@ const products = [
     logo: "/projects/handsoff_logo.png",
     links: [
       { label: "Get it on Google Play", url: "https://play.google.com/apps/testing/com.shafyworks.handsoff.wear" },
+      { label: "Website", url: "https://hands-off-6e643.web.app" },
       { label: "Setup guide", url: "https://hands-off-6e643.web.app/start" },
       { label: "Privacy policy", url: "https://hands-off-6e643.web.app/privacy" },
       { label: "Delete your data", url: "https://hands-off-6e643.web.app/delete-account" },

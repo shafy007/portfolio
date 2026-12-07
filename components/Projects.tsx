@@ -100,7 +100,10 @@ const categories = [
         badge: "shafyworks",
         hook: "A sci-fi scanner for your Wear OS watch, built with Flutter Flame, Flutter's game engine, for the animated radar. Scan a random Pokémon, search by name, save favorites, and read base stats, abilities and full evolution chains, all with rotating-bezel scrolling and data cached after first load.",
         tags: ["Flutter Flame", "Wear OS"],
-        links: [{ label: "Privacy policy", url: "https://hands-off-6e643.web.app/wristdex-privacy" }],
+        links: [
+          { label: "Website", url: "https://wristdex-app.web.app" },
+          { label: "Privacy policy", url: "https://wristdex-app.web.app/privacy" },
+        ],
         image: "/projects/wristdex_logo.png",
         imageFit: "contain" as const,
       },
