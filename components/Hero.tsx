@@ -19,7 +19,7 @@ export default function Hero() {
           transition={{ duration: 0.7, ease }}
           className="mb-8 text-sm tracking-wide text-[var(--text-muted)]"
         >
-          Backend Developer · Noida, India
+          Full Stack Developer · Founder of shafyworks · Noida, India
         </motion.p>
 
         <motion.h1
@@ -45,7 +45,7 @@ export default function Hero() {
           transition={{ duration: 0.9, ease, delay: 0.32 }}
           className="mt-8 max-w-lg text-[17px] leading-relaxed text-[var(--text-muted)]"
         >
-          Backend developer working in Node.js, AWS, MySQL and Python, with generative AI and agentic systems: voice agents, RAG and LangGraph. Over five years at Aeologic, from production Flutter apps to live backends.
+          Full stack developer across Flutter, React, Node.js, AWS, Docker and MySQL, with generative AI and agentic systems on top: voice agents, RAG and LangGraph. Five years at Aeologic, from the UI through the API and database to deployment.
         </motion.p>
 
         <motion.div

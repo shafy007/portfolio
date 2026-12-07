@@ -1,0 +1,20 @@
+---
+title: "Where the site's facts come from and the shafyworks setup"
+author: Shafquat
+date: 2026-12-07
+branch: main
+cost: { minutes: 2, tokens: 5434 }
+id: l-e18754bf
+scope: repo
+status: active
+src: agent
+touches:
+  - components/Projects.tsx
+  - components/About.tsx
+  - app/layout.tsx
+  - components/Nav.tsx
+  - public/projects/otto_logo.svg
+---
+
+LinkedIn is the source of truth for titles and skills (it now says Full Stack Developer, with React and Docker), so components/Hero.tsx, About.tsx, Experience.tsx and app/layout.tsx use that, not the older resume wording 'Back End Developer'. Items that exist only on the resume (Nett Dating, NFC jewellery app, vin_scanner, custom_calendar, Streamlit proofs of concept, education) are kept because LinkedIn does not list them. SetNest stays described as a junior backend role under a senior developer, as on both LinkedIn and the resume, even though the user files it under Flutter. Hearsay is the user's personal project and is NOT under shafyworks (confirmed), so it keeps the Personal badge in components/Projects.tsx; only Wristdex and Hands:Off carry the shafyworks badge. shafyworks is the user's own studio and publisher of Wristdex and Hands:Off; components/Shafyworks.tsx carries the facts a Play Console reviewer needs (package names, status, privacy and delete-your-data links, support email). Those policy pages are hosted on the Hands:Off Firebase project (hands-off-6e643.web.app/privacy, /delete-account, /wristdex-privacy), not on this site, and the user will leave them as they are except for swapping their contact details and website to point at this portfolio site once it is deployed (a separate deploy of that project). Wristdex has no store link yet and Hands:Off links to its Play open-testing page, so update both once they are live. Public contact email is shafquatali93@gmail.com; do not put the work address on the site.
+public/resume.pdf backs the Resume button in components/Nav.tsx and is printed from resume/resume.html with headless Chrome, because no PDF library is installed on the machine (reportlab is missing) and Chrome gives clean text and one-page A4 control. Edit the HTML and reprint rather than editing the PDF; keep it to one page, check with a page count of 1. The resume carries the user's phone number and is publicly downloadable from the live site, which the user accepted. The Otto logo (public/projects/otto_logo.svg) was recreated by hand from the real splash screen because the repo only had the default Flutter icon, and Throughline's logo is an original mark in the portfolio's green; neither is an official brand asset.

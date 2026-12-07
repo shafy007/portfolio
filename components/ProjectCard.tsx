@@ -18,6 +18,7 @@ type Project = {
   links?: ProjectLink[];
   image?: string | string[];
   imageFit?: "cover" | "contain";
+  badge?: string;
 };
 
 export default function ProjectCard({ p, delay }: { p: Project; delay: number }) {
@@ -95,6 +96,17 @@ export default function ProjectCard({ p, delay }: { p: Project; delay: number })
         {renderImage()}
         
         <div>
+          {p.badge && (
+            <span
+              className={`mb-3 inline-block rounded-full border px-2.5 py-0.5 text-[11px] uppercase tracking-wider ${
+                p.badge === "shafyworks"
+                  ? "border-[var(--accent)]/50 bg-[var(--accent-soft)] text-[var(--accent)]"
+                  : "border-[var(--border)] text-[var(--text-muted)]"
+              }`}
+            >
+              {p.badge}
+            </span>
+          )}
           <h3 className="mb-3 text-2xl md:text-[28px] font-[var(--font-display)] text-[var(--text)] transition-colors duration-300 group-hover:text-[var(--accent)]">
             {p.title}
           </h3>

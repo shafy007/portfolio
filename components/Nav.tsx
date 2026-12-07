@@ -2,7 +2,9 @@ import Link from "next/link";
 
 const links = [
   { href: "#work", label: "Work" },
+  { href: "#shafyworks", label: "shafyworks" },
   { href: "#about", label: "About" },
+  { href: "#experience", label: "Experience" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -30,6 +32,8 @@ export default function Nav() {
           </div>
           <a
             href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-full border border-[var(--border)] px-4 py-1.5 text-sm text-[var(--text)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
           >
             Resume

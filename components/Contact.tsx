@@ -24,7 +24,7 @@ export default function Contact() {
           transition={{ duration: 0.6 }}
           className="max-w-xl font-[var(--font-display)] text-3xl leading-tight tracking-tight text-[var(--text)] md:text-4xl"
         >
-          Open to software engineering roles across backend, AI and mobile.
+          Open to full stack and software engineering roles across mobile, backend and AI.
         </motion.h2>
         <motion.p
           initial={{ opacity: 0, y: 12 }}
