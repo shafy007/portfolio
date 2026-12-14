@@ -13,7 +13,7 @@ const roles = [
     points: [
       "Handle and maintain the Node.js APIs behind the product.",
       "Work on the MySQL search queries, fixing and tuning them.",
-      "Help optimise slow queries and database access, contributing to lower database costs.",
+      "Help optimise slow queries and database access.",
       "Use AWS and Amazon Cognito, and work with MySQL and MongoDB, on a live production backend.",
     ],
     tags: ["Node.js", "MySQL", "MongoDB", "AWS", "Amazon Cognito"],

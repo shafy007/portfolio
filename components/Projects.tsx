@@ -21,7 +21,7 @@ const categories = [
       {
         title: "SetNest",
         badge: "Aeologic",
-        hook: "A property listing and rental platform, live on the App Store and Google Play, covering houses, hostels & PGs, and commercial spaces. Owners, hostel providers and brokers advertise vacancies; renters search on a map and book online with DigiLocker-verified users, secure payments and easy refunds. I work on the API and database layer: Node.js APIs, Amazon Cognito auth, and the MySQL search queries, where tuning slow queries helped lower database costs.",
+        hook: "A property listing and rental platform, live on the App Store and Google Play, covering houses, hostels & PGs, and commercial spaces. Owners, hostel providers and brokers advertise vacancies; renters search on a map and book online with DigiLocker-verified users, secure payments and easy refunds. I work on the API and database layer: Node.js APIs, Amazon Cognito auth, and the MySQL search queries, including tuning slow queries.",
         tags: ["Flutter", "Node.js", "MySQL", "MongoDB", "AWS Cognito"],
         href: "https://in.setnest.com/",
         linkLabel: "Visit SetNest",

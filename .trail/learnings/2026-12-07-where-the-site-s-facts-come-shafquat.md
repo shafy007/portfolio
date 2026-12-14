@@ -3,7 +3,7 @@ title: "Where the site's facts come from and the shafyworks setup"
 author: Shafquat
 date: 2026-12-07
 branch: main
-cost: { minutes: 35, tokens: 570709 }
+cost: { minutes: 70, tokens: 804302 }
 id: l-e18754bf
 scope: repo
 status: active
@@ -26,8 +26,16 @@ Update 8 Dec: both apps are in Closed testing on Google Play. Each shafyworks ca
 
 ## Decided
 Three one-page resumes are generated from resume/build.py: Flutter (Omgiva, Librish, Nett Dating, Hearsay, Throughline), Python and AI (Throughline, Otto, SetNest backend, Hearsay) and Portfolio (shafyworks first, then Omgiva as the frontend project, SetNest as the backend project, Hearsay, Throughline). The Portfolio one is copied to public/resume.pdf, so it is what the Resume button serves. SetNest is kept as a backend project in every resume and never claimed as Flutter work, because LinkedIn and the old resume describe the user's role there as junior backend on Node.js. Hearsay is labelled a personal project, not part of shafyworks. All three show the portfolio URL in the header.
+Resumes are tuned against Naukri's analyser: a section headed exactly 'Skills' (not 'Technical Skills' or 'Flutter Skills'), US spellings (jewelry, optimize), no hyphenated words that can break across a line, no repeated words or phrases (it flagged 'built', 'code', 'recording', 'closed testing on Google'), each bullet starting with a plain past-tense verb, and the education line short enough not to wrap (a wrapped 'Uttar Pradesh' was read as a duplicated word). The 250-500 words per page warning is ignored on purpose; the user wants a full page.
 
 ## Watch out
 Edit the data in build.py and rerun it; do not edit the PDFs. Each must stay on one A4 page (the script prints the page count). After regenerating, copy the Portfolio PDF to public/resume.pdf again, and pushing to main triggers a Vercel production deploy. The Wristdex and Hands:Off homepages already link to this site; their repos are separate and deployed on Firebase.
 
 In the code: resume/build.py, resume/README.md, public/resume.pdf, components/Nav.tsx
+Never invent metrics. Ask the user for real figures. In the code: resume/build.py
+
+## Tried and ruled out
+Starting Key Projects bullets with a verb before the bold project name ('Developed ThroughLine (...)') made the verb check fail on the Python resume, while name-first bullets ('ThroughLine (...): Developed ...') passed, so the name-first form is kept there. Adding bare counts (2 stores, 4 agents) did not clear 'Quantify your impact'; it needs percentage-style outcomes. The only honest percentages available are 88.9% Ragas faithfulness and 768 of 774 tests passing (99.2%); the real SetNest database cost drop is unknown and must come from the user.
+
+
+Update 14 Dec: the user said there is no measurable SetNest database cost drop, so the claim 'helped lower database costs' was removed from all three resumes (resume/build.py), the About and Experience sections and the SetNest card. SetNest bullets now say only that queries and database access were tuned. Do not reintroduce a cost-reduction claim unless the user supplies a real figure.

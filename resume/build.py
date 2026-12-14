@@ -53,7 +53,7 @@ INTERN = '<div class="row"><b>Flutter Developer Intern — Simba Developers</b><
 
 EDU = """<div><h2>Education</h2>
 <div class="row" style="margin-top:2px"><b>B.Tech, Computer Science Engineering</b><span>2017 – 2021</span></div>
-<p>Dr. APJ Abdul Kalam Technical University (AKTU), Uttar Pradesh</p></div>"""
+<p>Dr. A.P.J. Abdul Kalam Technical University</p></div>"""
 
 
 def venture(title, tag, prods):
@@ -96,21 +96,22 @@ CHIPS_CSS = """
 """
 
 AI_CSS = """
-body { font-size: 9.5pt; line-height: 1.38; }
+.proj .row span i { color: #15803d; font-style: normal; font-weight: 600; }
+body { font-size: 10.3pt; line-height: 1.43; }
 h2 { margin: 8px 0 3.5px; }
 .row { margin-top: 5px; }
 li { margin-bottom: 1.5px; }
 """
 
 PORT_CSS = CHIPS_CSS + """
-body { font-size: 9.75pt; line-height: 1.42; }
+body { font-size: 10.2pt; line-height: 1.44; }
 h2 { margin: 10px 0 4px; }
 .row { margin-top: 5px; }
 li { margin-bottom: 2px; }
 """
 
 FLUTTER_CSS = """
-body { font-size: 9.05pt; line-height: 1.35; padding-top: 10.5mm; padding-bottom: 6mm; }
+body { font-size: 9.55pt; line-height: 1.4; padding-top: 10.5mm; padding-bottom: 6mm; }
 h2 { margin: 8px 0 3.5px; }
 .row { margin-top: 4.5px; }
 .proj .row span i { color: #15803d; font-style: normal; font-weight: 600; }
@@ -122,51 +123,54 @@ h2 { margin: 8px 0 3.5px; }
 
 flutter = page(
     "Flutter &amp; FlutterFlow Developer | Production Mobile Apps",
-    "Flutter developer with 5 years of experience shipping production apps to the App Store and Google Play. Builds on Clean Architecture and BLoC, designs Firebase and Cloud Functions backends, and writes custom Dart and native platform code where the framework runs out. Owns an app from architecture to store release, and goes full stack with React, Node.js and AWS when a project needs it. Founder of <b>shafyworks</b>.",
+    "Flutter developer with 5 years of experience shipping production apps to the App Store and Google Play. Builds on Clean Architecture and BLoC, designs Firebase backends and adds native integrations. Goes full stack with React, AWS and Node.js. Founder of <b>shafyworks</b>.",
     "".join([
-        "<h2>Flutter Skills</h2>",
+        "<h2>Skills</h2>",
         skills([
-            ("Core", "Flutter, Dart, FlutterFlow, BLoC, Clean Architecture, Dart isolates, custom platform code, Flutter Flame (2D games)"),
-            ("Device &amp; ML", "Google ML Kit, camera and recording pipelines, NFC, Wear OS (Flutter and Kotlin)"),
-            ("Backend &amp; services", "Firebase (Firestore, FCM, Cloud Functions, Crashlytics, Analytics), RevenueCat, WebSockets, LiveKit, Stream Chat"),
-            ("Quality &amp; delivery", "Unit, widget and integration testing, code review, Git, CI/CD, GitHub Actions, Sentry, store releases"),
+            ("Mobile", "Flutter, Dart, FlutterFlow, BLoC, Clean Architecture, Dart isolates, Flutter Flame, Kotlin (Wear OS)"),
+            ("Backend &amp; services", "Firebase (Firestore, FCM, Cloud Functions, Crashlytics), RevenueCat, Google ML Kit, WebSockets, LiveKit"),
+            ("Delivery", "Unit, widget and integration testing, Git, CI/CD, GitHub Actions, Sentry, store releases"),
+            ("Full stack", "React, AWS, Node.js, MySQL, MongoDB, Python"),
         ]),
         "<h2>Flutter &amp; FlutterFlow Projects</h2>",
         proj("Omgiva", "Flutter · BLoC · Firebase · ML Kit", "App Store · Google Play", [
-            "Enterprise video storytelling app for planning, recording, editing and sharing short videos. Owned the Flutter architecture with Clean Architecture and BLoC.",
-            "Tracked down a crash-causing memory leak and fixed it with Dart isolates; rebuilt the recording pipeline to stay stable across 100K+ recordings.",
-            "Added a Google ML Kit shot-framing pipeline that gives real-time framing assistance while recording.",
+            "Architected the Flutter app with Clean Architecture and BLoC for an enterprise video storytelling platform.",
+            "Fixed a crash-causing memory leak with Dart isolates, keeping the app stable across 100K+ videos.",
+            "Added a Google ML Kit pipeline guiding shot framing in real time.",
         ]),
         proj("Librish", "FlutterFlow · Custom Dart · Firebase", "App Store · Google Play", [
-            "AI book tracking app built end to end: FlutterFlow and custom Dart frontend, Firebase backend, Cloud Functions and an AI recommendation engine.",
+            "Built an AI book tracker end to end: FlutterFlow frontend, Firebase backend, Cloud Functions and a recommendation engine.",
         ]),
         proj("Nett Dating", "FlutterFlow · Firebase · RevenueCat", "Google Play · iOS", [
-            "Norwegian dating app localized in English, Norwegian, Swedish and Danish. Handle releases and in-app billing with RevenueCat.",
-            "Kept the app compliant with store rules: Play billing 8.0 and target SDK 36 on Android, and a raised iOS 16.4 minimum so the card-checkout form works.",
+            "Delivered a Norwegian dating app in 4 languages with RevenueCat billing.",
+            "Met Play billing 8.0 and target SDK 36 requirements, and raised the iOS minimum to 16.4 so card checkout works.",
         ]),
         proj("Hearsay", "Flutter Flame · LLMs", "personal project", [
-            "Generative-agents sandbox in Flutter Flame, 2D and 3D versions: LLM-driven villagers with memory, reflection and planning at zero inference cost.",
+            "Created a 2D and 3D sandbox where LLM-driven villagers remember, reflect and plan at zero inference cost.",
         ]),
         proj("ThroughLine", "Python · PyRIT · FastAPI", "AI security SDK", [
-            "Safety and monitoring layer for AI agents that take real actions: red-teaming and jailbreak testing, guardrails and audit trails.",
+            "Built an SDK that red-teams AI agents, enforces guardrails and keeps audit trails, with eleven detectors.",
         ]),
         venture("shafyworks — Founder &amp; Developer", "OWN VENTURE", [
-            "<b>Wristdex</b> (Flutter Flame, Wear OS): a radar-style Pokémon scanner for the watch with search, favorites, stats, evolution chains and bezel scrolling. <b>Hands:Off</b> (Kotlin, Wear OS): approve coding-agent prompts from your wrist, with an end-to-end encrypted Node.js relay. Both in closed testing on Google Play.",
+            "Launched two Wear OS apps in closed testing on Google Play: <b>Wristdex</b> (Flutter Flame), a Pokémon scanner, and <b>Hands:Off</b> (Kotlin), which approves coding-agent prompts from the wrist.",
         ]),
         "<h2>Experience</h2>",
         role("Full Stack Developer — Aeologic Technologies Pvt. Ltd.", "Noida · On-site | May 2024 – Present", [
-            "Junior backend developer on SetNest, a property rental platform live on both stores: Node.js APIs, MySQL search queries and database cost reduction, with AWS and Amazon Cognito.",
+            "Maintain Node.js APIs for SetNest, a property rental platform live on 2 stores.",
+            "Tuned slow MySQL search queries and database access.",
+            "Operated AWS and Amazon Cognito authentication for the backend.",
         ]),
         role("Software Engineer — Aeologic Technologies Pvt. Ltd.", "Remote | Dec 2021 – May 2024", [
-            "Worked across the full stack on production apps, from Flutter frontends and Firebase / Cloud Functions backends to App Store and Google Play releases; shipped Omgiva, Librish, Nett Dating and an NFC jewellery app with custom Dart and native code.",
-            "Applied Clean Architecture and BLoC across the team's apps and mentored junior developers through code reviews; turned requirements from international clients into technical specifications.",
+            "Delivered 4 production apps in 2.5 years: Omgiva (stable across 100K+ videos), Librish, Nett Dating (4 languages) and an NFC jewelry app.",
+            "Applied Clean Architecture and BLoC across the team's apps.",
+            "Mentored junior developers and translated international client requirements into specifications.",
         ]),
         INTERN,
         '<div class="cols"><div><h2>Open Source &amp; Writing</h2>',
         bullets([
-            "<b>vin_scanner</b> on pub.dev: fixed a device-orientation barcode bug used in production apps.",
-            "<b>custom_calendar</b> on the FlutterFlow Marketplace.",
-            "Medium articles on BLoC, Dart isolates and state management.",
+            "Published <b>vin_scanner</b> on pub.dev, fixing a barcode orientation bug used in production.",
+            "Released <b>custom_calendar</b> to the FlutterFlow Marketplace.",
+            "Wrote Medium articles on BLoC and Dart isolates.",
         ]),
         "</div>", EDU, "</div>",
     ]),
@@ -178,44 +182,49 @@ flutter = page(
 # --------------------------------------------------------------------------
 ai = page(
     "Backend &amp; AI Engineer | Python, Node.js, Generative AI &amp; Agentic Systems",
-    "Software engineer with 5 years of experience across backend, generative AI and mobile. Builds production voice agents, RAG pipelines and multi-agent systems with LangGraph, Qdrant and Langfuse, evaluated and red-tested from the start, and works on a live Node.js and MySQL backend on AWS. Author of an agentic AI security SDK in Python. Founder of <b>shafyworks</b>.",
+    "Software engineer with 5 years of experience across backend, generative AI and mobile. Builds production voice agents and RAG pipelines with LangGraph, Qdrant and Langfuse, tested and red-teamed from the start, and maintains a live MySQL backend on AWS. Python author of ThroughLine, a security layer for AI agents. Founder of <b>shafyworks</b>.",
     "".join([
-        "<h2>Technical Skills</h2>",
+        "<h2>Skills</h2>",
         skills([
-            ("GenAI &amp; Agentic", "LangGraph, LangChain, RAG, multi-agent orchestration, voice agents (LiveKit), Ollama and on-device LLMs, Qdrant"),
-            ("AI Quality &amp; Security", "Langfuse, Ragas, DeepTeam, Promptfoo, PyRIT, Presidio, guardrails, jailbreak and prompt-injection testing"),
-            ("Backend", "Python, FastAPI, Node.js, REST APIs, WebSockets, query optimisation, Firebase Cloud Functions"),
-            ("Databases", "MySQL, PostgreSQL, MongoDB, SQLite, Qdrant (vector database)"),
-            ("Cloud &amp; Tools", "AWS, Amazon Cognito, Docker, CI/CD, GitHub Actions, Git, Sentry, unit and integration testing"),
-            ("Also", "Dart, Flutter, FlutterFlow, React, Kotlin (Wear OS)"),
+            ("GenAI &amp; Agents", "LangGraph, LangChain, RAG, agent orchestration, voice agents (LiveKit), Ollama, on-device LLMs"),
+            ("AI Quality &amp; Security", "Langfuse, Ragas, DeepTeam, Promptfoo, PyRIT, Presidio, guardrails, jailbreak testing"),
+            ("Backend", "Python, FastAPI, Node.js, REST APIs, WebSockets, query optimisation"),
+            ("Databases", "MySQL, PostgreSQL, MongoDB, SQLite, Qdrant"),
+            ("Cloud &amp; Tools", "AWS, Amazon Cognito, Docker, CI/CD, GitHub Actions, Git, Sentry"),
         ]),
-        "<h2>Professional Experience</h2>",
-        role("Full Stack Developer — Aeologic Technologies Pvt. Ltd.", "Noida · On-site | May 2024 – Present", [
-            "Junior backend developer on <b>SetNest</b>, a property listing and rental platform live on the App Store and Google Play, working under a senior backend developer on the Node.js backend.",
-            "Maintain Node.js APIs and tune MySQL property-search queries; helped lower database costs by optimising slow queries and database access.",
-            "Work on a live production backend with AWS, Amazon Cognito, MySQL and MongoDB.",
+        "<h2>Backend &amp; AI Projects</h2>",
+        proj("ThroughLine", "Python · FastAPI · PostgreSQL · PyRIT", "AI security SDK", [
+            "Built an SDK, collector and dashboard of 25,000+ lines that verify what AI agents did.",
+            "Delivered an append-only ledger, eleven detectors and 20 database migrations, with 768 of 774 tests passing (99.2%).",
         ]),
-        role("Software Engineer — Aeologic Technologies Pvt. Ltd.", "Remote | Dec 2021 – May 2024", [
-            "Designed <b>Otto AI</b>, a voice operations agent: LangGraph orchestration, Qdrant RAG, Langfuse tracing and cost tracking, Ragas faithfulness 0.889, DeepTeam / Promptfoo red-teaming.",
-            "Built an AI recommendation engine for Librish on Firebase with Cloud Functions; worked across the full stack on production Flutter and FlutterFlow apps released to both stores.",
-            "Turned business requirements from international clients into technical specifications; mentored junior developers through code reviews.",
+        proj("SetNest", "Node.js · MySQL · MongoDB · AWS Cognito", "App Store · Google Play", [
+            "Maintained the APIs and tuned slow MySQL search queries of a live rental platform.",
         ]),
-        INTERN,
-        "<h2>Key Projects</h2>",
-        bullets([
-            "<b>ThroughLine</b> (Python, FastAPI, PostgreSQL, PyRIT, Presidio): control and evidence layer for AI agents that take real actions. SDK, collector with an append-only ledger and eleven detectors, and a dashboard; action guardrails, false-claim detection, tamper-evident memory and a PyRIT red-team lab with a CI command that fails on any breach.",
-            "<b>Otto AI</b> (LangGraph, Qdrant, Langfuse, LiveKit): voice-first agent with RAG, durable conversation recording and cost-tracked observability; Ragas faithfulness 0.889.",
-            "<b>SetNest</b> (Node.js, MySQL, MongoDB, AWS Cognito): API and database layer of a live rental platform, including search queries and query optimisation.",
-            "<b>Hearsay</b> (LLMs, Flutter Flame): village of LLM-driven NPCs with memory, reflection and planning at zero inference cost.",
+        proj("Hearsay", "LLMs · Flutter Flame", "personal project", [
+            "Created a village of 6 LLM-driven NPCs that remember, reflect and plan at zero inference cost.",
         ]),
         venture("shafyworks — Founder &amp; Developer", "OWN VENTURE", [
-            "<b>Hands:Off</b>: approve coding-agent permission prompts from a Wear OS watch. Node.js and SQLite relay with end-to-end encrypted requests, adapters for Claude Code, Codex, Cursor and Antigravity. <b>Wristdex</b>: Wear OS Pokémon scanner. Both in closed testing on Google Play.",
+            "Launched 2 Wear OS apps in closed testing on Google Play: <b>Hands:Off</b> sends prompts from 4 coding agents to your wrist through an end-to-end encrypted relay on SQLite and Node.js, and <b>Wristdex</b> is a Pokémon scanner.",
         ]),
-        '<div class="cols"><div><h2>Achievements</h2>',
+        "<h2>Experience</h2>",
+        role("Full Stack Developer — Aeologic Technologies Pvt. Ltd.", "Noida · On-site | May 2024 – Present", [
+            "Maintain Node.js APIs for SetNest, a rental platform live on both stores.",
+            "Tuned slow MySQL search queries and database access.",
+            "Operate AWS and Amazon Cognito authentication for a live backend.",
+        ]),
+        role("Software Engineer — Aeologic Technologies Pvt. Ltd.", "Remote | Dec 2021 – May 2024", [
+            "Delivered 4 production apps: Omgiva (Flutter) plus Librish, Nett Dating and an NFC jewelry app (FlutterFlow).",
+            "Designed Otto AI, a voice agent with LangGraph and Qdrant RAG, reaching a Ragas faithfulness score of 0.889.",
+            "Red-teamed Otto with DeepTeam and Promptfoo to harden prompts and tools.",
+            "Built the Librish AI recommendation engine with Firebase Cloud Functions.",
+            "Mentored junior developers and translated client requirements into specifications.",
+        ]),
+        INTERN,
+        '<div class="cols"><div><h2>Open Source &amp; Writing</h2>',
         bullets([
-            "Raised a RAG voice agent to Ragas faithfulness 0.889 and hardened it with red-teaming.",
-            "Built demand-prediction and AI chatbot proofs of concept on Streamlit Cloud for Aeologic's AI roadmap.",
-            "Technical articles on Medium; <b>vin_scanner</b> published on pub.dev.",
+            "Published <b>vin_scanner</b> on pub.dev, used in production apps.",
+            "Built 2 proofs of concept, demand prediction and an AI chatbot, on Streamlit Cloud.",
+            "Wrote Medium articles on BLoC and Dart isolates.",
         ]),
         "</div>", EDU, "</div>",
     ]),
@@ -227,39 +236,45 @@ ai = page(
 # --------------------------------------------------------------------------
 portfolio = page(
     "Independent Developer | Founder of shafyworks | Full Stack, Wear OS &amp; AI",
-    "Full stack developer with 5 years of experience who builds and ships products end to end: Flutter and React frontends, Node.js and MySQL backends on AWS, and AI and agentic systems. Founder of <b>shafyworks</b>, an independent studio that designs, builds and publishes its own apps, with two Wear OS products in closed testing on Google Play. Full project write-ups, store links and contact details are at <b>" + PORTFOLIO + "</b>.",
+    "Full stack developer with 5 years of experience building and shipping products end to end, from Flutter and React frontends to MySQL and Node.js backends on AWS, plus AI agent systems. Founder of <b>shafyworks</b>, an independent studio that designs, builds and publishes its own apps. Projects, store links and contact details: <b>" + PORTFOLIO + "</b>.",
     "".join([
-        venture("shafyworks — Founder &amp; Developer", "OWN VENTURE", WEAR),
-        "<h2>Selected Work</h2>",
-        bullets([
-            "<b>Omgiva</b> (Flutter, frontend; live on both stores): enterprise video storytelling app. Led the Flutter architecture with Clean Architecture and BLoC, fixed a crash-causing memory leak with Dart isolates and added a Google ML Kit shot-framing pipeline.",
-            "<b>SetNest</b> (Node.js, MySQL, AWS; backend; live on both stores): property listing and rental platform. Worked on the API and database layer, tuning MySQL search queries to help lower database costs, with Amazon Cognito and MongoDB.",
-            "<b>Hearsay</b> (Flutter Flame, LLMs; personal project): a sandbox of LLM-driven NPCs with memory, reflection and planning at zero inference cost.",
-            "<b>ThroughLine</b> (Python, FastAPI, PyRIT): agentic AI security SDK with red-teaming and jailbreak testing, guardrails and audit trails.",
+        venture("shafyworks — Founder &amp; Developer", "OWN VENTURE", [
+            "Launched two Wear OS apps, both in closed testing on Google Play.",
+            "<b>Wristdex</b> (Flutter Flame): Designed a Pokémon scanner with search, favorites, stats, evolution chains and bezel scrolling.",
+            "<b>Hands:Off</b> (Kotlin): Engineered an app that sends prompts from 4 coding agents (Claude Code, Codex, Cursor, Antigravity) to your wrist through an end-to-end encrypted relay running on SQLite and Node.js.",
         ]),
-        "<h2>Technical Skills</h2>",
+        "<h2>Projects</h2>",
+        bullets([
+            "<b>Omgiva</b> (Flutter, frontend): Led the Flutter architecture with Clean Architecture and BLoC, fixed a crash-causing memory leak with Dart isolates and added a Google ML Kit shot framing pipeline.",
+            "<b>SetNest</b> (Node.js, MySQL, AWS): Maintained its APIs and tuned MySQL search queries, with Amazon Cognito and MongoDB.",
+            "<b>Hearsay</b> (Flutter Flame, LLMs): Created a sandbox of LLM-driven NPCs that remember, reflect and plan at zero inference cost.",
+            "<b>ThroughLine</b> (Python, FastAPI, PyRIT): Developed an SDK that tests AI agents for jailbreaks, enforces guardrails and keeps audit trails, with eleven detectors.",
+        ]),
+        "<h2>Skills</h2>",
         skills([
-            ("Frontend &amp; Mobile", "Flutter, Dart, Flutter Flame, FlutterFlow, React, BLoC, Clean Architecture, Kotlin (Wear OS)"),
+            ("Frontend &amp; Mobile", "Flutter, Dart, Flutter Flame, FlutterFlow, React, BLoC, Clean Architecture, Kotlin"),
             ("Backend &amp; Cloud", "Node.js, Python, FastAPI, REST APIs, WebSockets, AWS, Amazon Cognito, Firebase, Docker, CI/CD"),
             ("Databases", "MySQL, MongoDB, PostgreSQL, SQLite, Qdrant"),
-            ("GenAI &amp; Agentic", "LangGraph, LangChain, RAG, voice agents, Langfuse, Ragas, DeepTeam, Promptfoo, PyRIT"),
+            ("GenAI &amp; Agents", "LangGraph, LangChain, RAG, voice agents, Langfuse, Ragas, DeepTeam, Promptfoo, PyRIT"),
         ]),
         "<h2>Professional Experience</h2>",
         role("Full Stack Developer — Aeologic Technologies Pvt. Ltd.", "Noida · On-site | May 2024 – Present", [
-            "Junior backend developer on SetNest under a senior backend developer: Node.js APIs, MySQL search queries and query optimisation, AWS and Amazon Cognito.",
-            "Helped lower database costs by tuning slow queries and database access on a live production backend.",
+            "Maintain Node.js APIs for SetNest, a rental platform live on both stores.",
+            "Tuned slow MySQL search queries and database access.",
+            "Operate AWS and Amazon Cognito authentication for a live backend.",
         ]),
         role("Software Engineer — Aeologic Technologies Pvt. Ltd.", "Remote | Dec 2021 – May 2024", [
-            "Shipped Omgiva (Flutter), Librish and Nett Dating (FlutterFlow) to the App Store and Google Play, and built the AI recommendation engine for Librish on Firebase.",
-            "Designed Otto AI, a voice operations agent (LangGraph, Qdrant RAG, Langfuse, Ragas faithfulness 0.889, red-teamed).",
-            "Mentored junior developers through code reviews and turned requirements from international clients into technical specifications.",
+            "Delivered 4 production apps: Omgiva (Flutter) plus Librish, Nett Dating and an NFC jewelry app (FlutterFlow).",
+            "Designed Otto AI, a voice agent with LangGraph and Qdrant RAG, reaching a Ragas faithfulness score of 0.889.",
+            "Developed the Librish AI recommendation engine with Firebase Cloud Functions.",
+            "Mentored junior developers and translated client requirements into specifications.",
         ]),
         INTERN,
         '<div class="cols"><div><h2>Open Source &amp; Writing</h2>',
         bullets([
-            "<b>vin_scanner</b> on pub.dev, used in production apps.",
-            "<b>custom_calendar</b> on the FlutterFlow Marketplace.",
-            "Technical articles on Medium: BLoC, Dart isolates, state management.",
+            "Published <b>vin_scanner</b> on pub.dev, used in production apps.",
+            "Released <b>custom_calendar</b> to the FlutterFlow Marketplace.",
+            "Wrote Medium articles on BLoC and Dart isolates.",
         ]),
         "</div>", EDU, "</div>",
     ]),

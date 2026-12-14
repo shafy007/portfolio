@@ -59,7 +59,7 @@ export default function About() {
               I&apos;m a full stack software developer with five years of experience building and shipping production systems end to end: Flutter and React frontends, Node.js and MySQL backends on AWS, Docker-based deployments, and AI and agentic systems on top. I&apos;m comfortable owning a feature from the UI through the API and database to deployment.
             </p>
             <p className="text-[17px] leading-relaxed text-[var(--text-muted)]">
-              At Aeologic Technologies in Noida I work on SetNest, a property listing and rental platform live on the App Store and Google Play, fixing and optimising Node.js APIs and MySQL queries and helping bring down database costs. I&apos;ve shipped production apps to both stores, including Omgiva in Flutter and Librish in FlutterFlow, and fixed a crash-causing memory leak with Dart isolates. In AI I build voice agents, RAG pipelines and multi-agent systems with observability, evaluation and security baked in from the start.
+              At Aeologic Technologies in Noida I work on SetNest, a property listing and rental platform live on the App Store and Google Play, fixing and optimising Node.js APIs and MySQL queries. I&apos;ve shipped production apps to both stores, including Omgiva in Flutter and Librish in FlutterFlow, and fixed a crash-causing memory leak with Dart isolates. In AI I build voice agents, RAG pipelines and multi-agent systems with observability, evaluation and security baked in from the start.
             </p>
             <ul className="flex flex-wrap gap-2 pt-1">
               {strengths.map((s) => (
