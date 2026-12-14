@@ -69,8 +69,13 @@ def bullets(items):
     return "<ul>" + "".join(f"<li>{i}</li>" for i in items) + "</ul>"
 
 
-def page(role_line, summary, body):
-    return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Shafquat Majid — Resume</title><style>{CSS}</style></head><body>
+def proj(title, stack, where, points):
+    lis = "".join(f"<li>{x}</li>" for x in points)
+    return (f'<div class="proj"><div class="row"><b>{title}</b><span><i>{stack}</i> | {where}</span></div><ul>{lis}</ul></div>')
+
+
+def page(role_line, summary, body, extra_css=""):
+    return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Shafquat Majid — Resume</title><style>{CSS}{extra_css}</style></head><body>
 <h1>Shafquat Majid</h1><div class="role">{role_line}</div><div class="contact">{CONTACT}</div>
 <h2>Professional Summary</h2><p>{summary}</p>
 {body}
@@ -84,45 +89,88 @@ WEAR = [
 # --------------------------------------------------------------------------
 # 1. Flutter
 # --------------------------------------------------------------------------
+CHIPS_CSS = """
+.chips { display: flex; gap: 6px; margin-top: 7px; }
+.chips div { flex: 1; border: 1px solid #bbf7d0; background: #f0fdf4; border-radius: 4px; padding: 3px 7px; font-size: 8.4pt; color: #14532d; text-align: center; line-height: 1.25; }
+.chips b { display: block; font-size: 11pt; color: #15803d; }
+"""
+
+AI_CSS = """
+body { font-size: 9.5pt; line-height: 1.38; }
+h2 { margin: 8px 0 3.5px; }
+.row { margin-top: 5px; }
+li { margin-bottom: 1.5px; }
+"""
+
+PORT_CSS = CHIPS_CSS + """
+body { font-size: 9.75pt; line-height: 1.42; }
+h2 { margin: 10px 0 4px; }
+.row { margin-top: 5px; }
+li { margin-bottom: 2px; }
+"""
+
+FLUTTER_CSS = """
+body { font-size: 9.05pt; line-height: 1.35; padding-top: 10.5mm; padding-bottom: 6mm; }
+h2 { margin: 8px 0 3.5px; }
+.row { margin-top: 4.5px; }
+.proj .row span i { color: #15803d; font-style: normal; font-weight: 600; }
+.chips { display: flex; gap: 6px; margin-top: 7px; }
+.chips div { flex: 1; border: 1px solid #bbf7d0; background: #f0fdf4; border-radius: 4px; padding: 3px 7px; font-size: 8.4pt; color: #14532d; text-align: center; line-height: 1.25; }
+.chips b { display: block; font-size: 11pt; color: #15803d; }
+.skills p { margin-bottom: 2.5px; }
+"""
+
 flutter = page(
-    "Flutter &amp; FlutterFlow Developer | Mobile Apps, Full Stack",
-    "Flutter developer with 5 years of experience shipping production apps to the App Store and Google Play: Flutter and FlutterFlow on Clean Architecture and BLoC, Firebase and Cloud Functions backends, and custom Dart and native platform code. Also full stack across React, Node.js and AWS, and founder of <b>shafyworks</b>, with two Wear OS apps in closed testing on Google Play.",
+    "Flutter &amp; FlutterFlow Developer | Production Mobile Apps",
+    "Flutter developer with 5 years of experience shipping production apps to the App Store and Google Play. Builds on Clean Architecture and BLoC, designs Firebase and Cloud Functions backends, and writes custom Dart and native platform code where the framework runs out. Owns an app from architecture to store release, and goes full stack with React, Node.js and AWS when a project needs it. Founder of <b>shafyworks</b>.",
     "".join([
-        "<h2>Technical Skills</h2>",
+        "<h2>Flutter Skills</h2>",
         skills([
-            ("Flutter &amp; Dart", "Flutter, Dart, FlutterFlow, BLoC, Clean Architecture, Flutter Flame, Dart isolates, Google ML Kit, custom platform code"),
-            ("Services", "Firebase (Firestore, FCM, Cloud Functions, Crashlytics), RevenueCat, WebSockets, LiveKit, Stream Chat, Kotlin (Wear OS)"),
-            ("Delivery &amp; Quality", "Unit, widget and integration testing, code review, Git, CI/CD, GitHub Actions, Sentry, App Store and Google Play releases"),
-            ("Also", "Node.js, Python, React, AWS, Docker, MySQL, MongoDB, LangGraph, RAG, Langfuse"),
+            ("Core", "Flutter, Dart, FlutterFlow, BLoC, Clean Architecture, Dart isolates, custom platform code, Flutter Flame (2D games)"),
+            ("Device &amp; ML", "Google ML Kit, camera and recording pipelines, NFC, Wear OS (Flutter and Kotlin)"),
+            ("Backend &amp; services", "Firebase (Firestore, FCM, Cloud Functions, Crashlytics, Analytics), RevenueCat, WebSockets, LiveKit, Stream Chat"),
+            ("Quality &amp; delivery", "Unit, widget and integration testing, code review, Git, CI/CD, GitHub Actions, Sentry, store releases"),
         ]),
-        "<h2>Professional Experience</h2>",
-        role("Software Engineer — Aeologic Technologies Pvt. Ltd.", "Remote | Dec 2021 – May 2024", [
-            "Worked across the full stack on production apps, from Flutter frontends and Firebase / Cloud Functions backends to App Store and Google Play releases.",
-            "Owned the Flutter architecture of <b>Omgiva</b> (Clean Architecture, BLoC); fixed a crash-causing memory leak with Dart isolates and added a Google ML Kit shot-framing pipeline.",
-            "Built <b>Librish</b> (FlutterFlow) end to end: custom Dart frontend, Firebase backend, Cloud Functions and an AI recommendation engine.",
-            "Delivered FlutterFlow apps including <b>Nett Dating</b>, a Norwegian dating app live on the Play Store, and an NFC jewellery app with custom Dart and native code.",
-            "Applied Clean Architecture and BLoC across the team's apps and mentored junior developers through code reviews.",
+        "<h2>Flutter &amp; FlutterFlow Projects</h2>",
+        proj("Omgiva", "Flutter · BLoC · Firebase · ML Kit", "App Store · Google Play", [
+            "Enterprise video storytelling app for planning, recording, editing and sharing short videos. Owned the Flutter architecture with Clean Architecture and BLoC.",
+            "Tracked down a crash-causing memory leak and fixed it with Dart isolates; rebuilt the recording pipeline to stay stable across 100K+ recordings.",
+            "Added a Google ML Kit shot-framing pipeline that gives real-time framing assistance while recording.",
         ]),
+        proj("Librish", "FlutterFlow · Custom Dart · Firebase", "App Store · Google Play", [
+            "AI book tracking app built end to end: FlutterFlow and custom Dart frontend, Firebase backend, Cloud Functions and an AI recommendation engine.",
+        ]),
+        proj("Nett Dating", "FlutterFlow · Firebase · RevenueCat", "Google Play · iOS", [
+            "Norwegian dating app localized in English, Norwegian, Swedish and Danish. Handle releases and in-app billing with RevenueCat.",
+            "Kept the app compliant with store rules: Play billing 8.0 and target SDK 36 on Android, and a raised iOS 16.4 minimum so the card-checkout form works.",
+        ]),
+        proj("Hearsay", "Flutter Flame · LLMs", "personal project", [
+            "Generative-agents sandbox in Flutter Flame, 2D and 3D versions: LLM-driven villagers with memory, reflection and planning at zero inference cost.",
+        ]),
+        proj("ThroughLine", "Python · PyRIT · FastAPI", "AI security SDK", [
+            "Safety and monitoring layer for AI agents that take real actions: red-teaming and jailbreak testing, guardrails and audit trails.",
+        ]),
+        venture("shafyworks — Founder &amp; Developer", "OWN VENTURE", [
+            "<b>Wristdex</b> (Flutter Flame, Wear OS): a radar-style Pokémon scanner for the watch with search, favorites, stats, evolution chains and bezel scrolling. <b>Hands:Off</b> (Kotlin, Wear OS): approve coding-agent prompts from your wrist, with an end-to-end encrypted Node.js relay. Both in closed testing on Google Play.",
+        ]),
+        "<h2>Experience</h2>",
         role("Full Stack Developer — Aeologic Technologies Pvt. Ltd.", "Noida · On-site | May 2024 – Present", [
-            "Junior backend developer on <b>SetNest</b>, a property rental platform live on the App Store and Google Play: Node.js APIs, MySQL search queries and database cost reduction, with AWS and Amazon Cognito.",
+            "Junior backend developer on SetNest, a property rental platform live on both stores: Node.js APIs, MySQL search queries and database cost reduction, with AWS and Amazon Cognito.",
+        ]),
+        role("Software Engineer — Aeologic Technologies Pvt. Ltd.", "Remote | Dec 2021 – May 2024", [
+            "Worked across the full stack on production apps, from Flutter frontends and Firebase / Cloud Functions backends to App Store and Google Play releases; shipped Omgiva, Librish, Nett Dating and an NFC jewellery app with custom Dart and native code.",
+            "Applied Clean Architecture and BLoC across the team's apps and mentored junior developers through code reviews; turned requirements from international clients into technical specifications.",
         ]),
         INTERN,
-        "<h2>Key Projects</h2>",
-        bullets([
-            "<b>Omgiva</b> (Flutter, live on both stores): video story app. Clean Architecture, BLoC, Dart-isolate crash fix, ML Kit shot framing.",
-            "<b>Librish</b> (FlutterFlow, live on both stores) and <b>Nett Dating</b> (FlutterFlow, live on the Play Store): Firebase, Cloud Functions, RevenueCat billing, four-language localization.",
-            "<b>Hearsay</b> (Flutter Flame, LLMs): village of LLM-driven NPCs with memory, reflection and planning at zero inference cost.",
-            "<b>ThroughLine</b> (Python, PyRIT): agentic AI security SDK with red-teaming and jailbreak testing, guardrails and audit trails.",
-        ]),
-        venture("shafyworks — Founder &amp; Developer", "OWN VENTURE", WEAR),
         '<div class="cols"><div><h2>Open Source &amp; Writing</h2>',
         bullets([
             "<b>vin_scanner</b> on pub.dev: fixed a device-orientation barcode bug used in production apps.",
-            "<b>custom_calendar</b> component on the FlutterFlow Marketplace.",
+            "<b>custom_calendar</b> on the FlutterFlow Marketplace.",
             "Medium articles on BLoC, Dart isolates and state management.",
         ]),
         "</div>", EDU, "</div>",
     ]),
+    FLUTTER_CSS,
 )
 
 # --------------------------------------------------------------------------
@@ -171,6 +219,7 @@ ai = page(
         ]),
         "</div>", EDU, "</div>",
     ]),
+    AI_CSS,
 )
 
 # --------------------------------------------------------------------------
@@ -198,10 +247,12 @@ portfolio = page(
         "<h2>Professional Experience</h2>",
         role("Full Stack Developer — Aeologic Technologies Pvt. Ltd.", "Noida · On-site | May 2024 – Present", [
             "Junior backend developer on SetNest under a senior backend developer: Node.js APIs, MySQL search queries and query optimisation, AWS and Amazon Cognito.",
+            "Helped lower database costs by tuning slow queries and database access on a live production backend.",
         ]),
         role("Software Engineer — Aeologic Technologies Pvt. Ltd.", "Remote | Dec 2021 – May 2024", [
             "Shipped Omgiva (Flutter), Librish and Nett Dating (FlutterFlow) to the App Store and Google Play, and built the AI recommendation engine for Librish on Firebase.",
-            "Designed Otto AI, a voice operations agent (LangGraph, Qdrant RAG, Langfuse, Ragas faithfulness 0.889, red-teamed); mentored junior developers through code reviews.",
+            "Designed Otto AI, a voice operations agent (LangGraph, Qdrant RAG, Langfuse, Ragas faithfulness 0.889, red-teamed).",
+            "Mentored junior developers through code reviews and turned requirements from international clients into technical specifications.",
         ]),
         INTERN,
         '<div class="cols"><div><h2>Open Source &amp; Writing</h2>',
@@ -212,6 +263,7 @@ portfolio = page(
         ]),
         "</div>", EDU, "</div>",
     ]),
+    PORT_CSS,
 )
 
 DOCS = {
