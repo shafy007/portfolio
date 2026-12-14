@@ -1,9 +1,16 @@
-# Resume source
+# Resume sources
 
-`resume.html` is the source of `public/resume.pdf` (the Resume button). Regenerate with:
+`build.py` generates three one-page A4 resumes with headless Chrome:
+
+| File | For |
+|---|---|
+| `pdf/Shafquat_Majid_Resume_Flutter.pdf` | Flutter and FlutterFlow roles |
+| `pdf/Shafquat_Majid_Resume_Python_AI.pdf` | Backend, Python and AI roles |
+| `pdf/Shafquat_Majid_Resume_Portfolio.pdf` | The portfolio site (copied to `public/resume.pdf`, the Resume button) |
 
 ```bash
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf=public/resume.pdf file://$PWD/resume/resume.html
+python3 resume/build.py
+cp resume/pdf/Shafquat_Majid_Resume_Portfolio.pdf public/resume.pdf
 ```
 
-It must stay on one A4 page.
+Each must stay on one page; the script prints the page count.
