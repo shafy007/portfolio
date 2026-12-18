@@ -25,7 +25,7 @@ const products = [
     logo: "/projects/handsoff_logo.png",
     links: [
       { label: "Get it on Google Play", url: "https://play.google.com/apps/testing/com.shafyworks.handsoff.wear" },
-      { label: "Website", url: "https://hands-off-6e643.web.app" },
+      { label: "Website", url: "https://handsoff.web.app" },
     ],
   },
 ];

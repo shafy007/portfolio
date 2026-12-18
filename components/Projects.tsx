@@ -114,7 +114,7 @@ const categories = [
         tags: ["Wear OS", "Kotlin", "Node.js", "E2E Encryption"],
         links: [
           { label: "Get it on Google Play", url: "https://play.google.com/apps/testing/com.shafyworks.handsoff.wear" },
-          { label: "Website", url: "https://hands-off-6e643.web.app" },
+          { label: "Website", url: "https://handsoff.web.app" },
         ],
         image: "/projects/handsoff_logo.png",
         imageFit: "contain" as const,

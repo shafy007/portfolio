@@ -1,7 +1,7 @@
 const links = [
   { label: "Resume", href: "/resume.pdf" },
   { label: "shafyworks", href: "#shafyworks" },
-  { label: "Privacy policy", href: "https://hands-off-6e643.web.app/privacy" },
+  { label: "Privacy policy", href: "https://handsoff.web.app/privacy" },
   { label: "Contact", href: "mailto:shafquatali93@gmail.com" },
 ];
 
